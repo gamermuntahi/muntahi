@@ -42,7 +42,7 @@ body {
             rgba(0, 0, 0, 0.42),
             rgba(0, 0, 0, 0.62)
         ),
-        url("../images/me.png") center / cover no-repeat;
+        url("../images/me.webp") center / cover no-repeat;
 
     filter: blur(10px);
     transform: scale(1.06);
@@ -260,7 +260,7 @@ body {
     background: linear-gradient(
         90deg,
         transparent,
-        rgba(255, 255, 255, 0.55),
+        var(--theme-surface),
         transparent
     );
 

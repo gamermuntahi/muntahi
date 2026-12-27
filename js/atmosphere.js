@@ -36,7 +36,7 @@
       fogRoot.appendChild(layer);
     });
     root.appendChild(fogRoot);
-    document.body.prepend(root);
+    return; // fog layers off: they caused lag
 
     const atmosphericLayers = [...root.querySelectorAll(".cinematic-fog-layer")];
     let pointerX = 0;

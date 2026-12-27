@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://muntahi.vercel.app/sitemap.xml

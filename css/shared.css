@@ -102,7 +102,7 @@ body, body::before, body::after, main, section, footer, header, article, button,
 .creations-header h1,
 .contact-header h1 { color:var(--theme-text-strong); }
 
-.contact-content span,
+
 .creation-content p,
 .service-card p,
 .mindset-card p,

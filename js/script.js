@@ -35,22 +35,6 @@ document.addEventListener("DOMContentLoaded", () => {
         );
         const scrollProgress = Math.min(world.scrollY / totalHeight, 1);
 
-        root.style.setProperty("--world-x", pointerX.toFixed(4));
-        root.style.setProperty("--world-y", pointerY.toFixed(4));
-        root.style.setProperty("--world-x-shift", `${((pointerX - 0.5) * 2).toFixed(4)}`);
-        root.style.setProperty("--world-y-shift", `${((pointerY - 0.5) * 2).toFixed(4)}`);
-        root.style.setProperty("--world-x-percent", `${((pointerX - 0.5) * 4).toFixed(2)}%`);
-        root.style.setProperty("--world-y-percent", `${((pointerY - 0.5) * 4).toFixed(2)}%`);
-        root.style.setProperty("--world-x-px", `${((pointerX - 0.5) * -20).toFixed(1)}px`);
-        root.style.setProperty("--world-y-px", `${((pointerY - 0.5) * -14).toFixed(1)}px`);
-        root.style.setProperty("--hero-content-x", `${((pointerX - 0.5) * -3).toFixed(1)}px`);
-        root.style.setProperty("--hero-content-y", `${((pointerY - 0.5) * -2).toFixed(1)}px`);
-        root.style.setProperty("--orb-x", `${((pointerX - 0.5) * 18).toFixed(1)}px`);
-        root.style.setProperty("--orb-y", `${((pointerY - 0.5) * 14).toFixed(1)}px`);
-        root.style.setProperty("--ring-one-x", `${((pointerX - 0.5) * 8).toFixed(1)}px`);
-        root.style.setProperty("--ring-one-y", `${((pointerY - 0.5) * 6).toFixed(1)}px`);
-        root.style.setProperty("--ring-two-x", `${((pointerX - 0.5) * -12).toFixed(1)}px`);
-        root.style.setProperty("--ring-two-y", `${((pointerY - 0.5) * -8).toFixed(1)}px`);
         root.style.setProperty("--pointer-x", `${world.targetX.toFixed(1)}px`);
         root.style.setProperty("--pointer-y", `${world.targetY.toFixed(1)}px`);
         root.style.setProperty("--scroll-y", `${world.scrollY.toFixed(1)}px`);

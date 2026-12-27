@@ -359,9 +359,9 @@ nav {
     padding: 7px 12px;
     border: 1px solid var(--border);
     border-radius: 30px;
-    color: var(--muted);
+    color: black !important;
     font-size: .7rem;
-    background: color-mix(in srgb, var(--theme-accent-contrast) 67%, transparent);
+    background: color-mix(in srgb, rgb(175, 175, 175) 67%, transparent);
 }
 
 .status-dot {
@@ -555,7 +555,7 @@ nav {
 
 .btn-primary,
 .contact-button {
-    color: var(--theme-accent-contrast);
+    color: white;
     background: var(--gradient);
     box-shadow: 0 12px 30px color-mix(in srgb, var(--theme-accent-strong) 20%, transparent);
     width: auto;
@@ -563,7 +563,7 @@ nav {
 
 .btn-primary:hover,
 .contact-button:hover {
-    color:var(--theme-accent-soft);
+    color:Black;
 }
 
 .btn-secondary {
@@ -718,9 +718,9 @@ nav {
     padding: 20px 25px;
     display: flex;
     justify-content: space-between;
-    border: 1px solid var(--border);
+    border: 1px solid var(--blue);
     border-radius: 20px;
-    background: color-mix(in srgb, var(--theme-accent-contrast) 67%, transparent);
+    background: color-mix(in srgb, black 85%, transparent);
     box-shadow: var(--shadow);
 }
 
@@ -735,7 +735,8 @@ nav {
 }
 
 .intro-item span {
-    color: var(--muted);
+    color: color-mix(in srgb, var(--blue) 70%, transparent);;
+    font-weight: bold;
     font-size: .8rem;
 }
 
@@ -861,7 +862,7 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: var(--theme-text); /* Ensures text is visible */
+    color: var(--blue); /* Ensures text is visible */
     margin-bottom: 50px;
 }
 .google-search i{
@@ -1192,9 +1193,9 @@ nav {
     padding: 100px 30px;
     text-align: center;
     overflow: hidden;
-    border: 1px solid color-mix(in srgb, var(--theme-accent-strong) 9%, transparent);
+    border: 1px solid color-mix(in srgb, var(--blue) 60%, transparent);
     border-radius: 35px;
-    background: linear-gradient(135deg, var(--theme-accent-contrast), var(--theme-bg-soft));
+    background: linear-gradient(135deg, black, var(--theme-bg-soft));
     box-shadow: var(--shadow);
 }
 
@@ -1205,7 +1206,7 @@ nav {
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
-    background: radial-gradient(circle, color-mix(in srgb, var(--theme-accent-soft) 20%, transparent), transparent 65%);
+    background: radial-gradient(circle, color-mix(in srgb, var(--blue) 50%, transparent) 0%, transparent 60%);
 }
 
 .contact-content {
@@ -1877,7 +1878,7 @@ footer {
 .mc-grass-block__glint {
     z-index: 1;
     opacity: .18;
-    background: linear-gradient(135deg, rgba(255,255,255,.75), transparent 28%, transparent 68%, rgba(0,0,0,.22));
+    background: linear-gradient(135deg, var(--theme-surface), transparent 28%, transparent 68%, rgba(0,0,0,.22));
     mix-blend-mode: soft-light;
 }
 

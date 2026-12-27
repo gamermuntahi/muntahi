@@ -54,7 +54,7 @@
         "images/fog/fog_7.png",
         "images/shrf.jpg",
         "images/sun_rays.png",
-        "images/titan.png"
+        "images/titan.webp"
       ];
 
       function shuffleImages(images) {

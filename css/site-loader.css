@@ -28,7 +28,7 @@ body.site-loader-active { overflow: hidden; }
 
 .site-loader__background {
   inset: -40px;
-  background: url("../images/me.png") center / cover no-repeat;
+  background: url("../images/me.webp") center / cover no-repeat;
   filter: blur(10px);
   transform: scale(1.06);
   opacity: 0.25;
