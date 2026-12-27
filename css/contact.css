@@ -257,7 +257,7 @@
         transform: scale(1.08) rotate(-3deg);
 
         background: var(--theme-accent);
-        color: var(--theme-accent-contrast);
+        color: white;
 
         box-shadow:
           0 12px 30px var(--theme-glow);
