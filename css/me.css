@@ -567,7 +567,7 @@
 
       .timeline-dot {
         position: relative;
-        z-index: 2;
+        z-index: 999;
 
         width: 39px;
         height: 39px;
@@ -761,7 +761,7 @@
 
         background: var(--theme-accent-contrast);
 
-        color: var(--theme-text);
+        color: Black;
 
         font-size: 13px;
         font-weight: 700;
@@ -899,6 +899,7 @@
 
         .timeline-item {
           gap: 15px;
+          z-index: 999;
         }
 
         .timeline-content {
