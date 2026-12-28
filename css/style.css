@@ -333,6 +333,11 @@ nav {
     font-size: clamp(1.5rem, 8vw, 1.875rem) !important;
     white-space: normal;
   }
+  
+  .hero-btns {
+    width: min(90%, 300px);
+    gap: 10px;
+  }
 }
 .social-icon::after {
     content: attr(data-tooltip);
