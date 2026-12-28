@@ -331,9 +331,19 @@ if (changingText) {
         }, { passive: true });
     }
 
-    document.querySelectorAll(".project-card, .skill-card, .process-card").forEach((card) => {
-        addDepthTilt(card, { maxTilt: card.classList.contains("project-card") ? 4 : 3, inner: ".project-image img" });
-    });
+    const bindDepthTilt = () => {
+        document.querySelectorAll(".project-card, .skill-card, .process-card").forEach((card) => {
+            if (card.dataset.depthTiltBound) return;
+            card.dataset.depthTiltBound = "1";
+            addDepthTilt(card, { maxTilt: card.classList.contains("project-card") ? 4 : 3, inner: ".project-image img" });
+        });
+    };
+
+    bindDepthTilt();
+    if (window.portfolioConfigReady && typeof window.portfolioConfigReady.then === "function") {
+        window.portfolioConfigReady.then(bindDepthTilt);
+    }
+    document.addEventListener("portfolio:config-ready", bindDepthTilt);
 
     document.querySelectorAll(".btn-primary, .text-link, .cta-button").forEach((button) => {
         addMagneticMotion(button, 0.12);

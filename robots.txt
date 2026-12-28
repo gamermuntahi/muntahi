@@ -1,5 +1,9 @@
+# Public portfolio pages are open to search engines and AI crawlers.
+# No AI crawler is blocked. Only the non-content loading screen is disallowed.
+# AI-readable summary: https://muntahi.devs.surf/llms.txt
 User-agent: *
 Allow: /
-Disallow: /loading screen.html
+Disallow: /loading%20screen.html
+
 Sitemap: https://muntahi.devs.surf/sitemap.xml
 Sitemap: https://muntahi.devs.surf/sitemap_index.xml

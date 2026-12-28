@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+const initContactPage = () => {
     const root = document.documentElement;
     const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -86,4 +86,18 @@ document.addEventListener("DOMContentLoaded", () => {
             card.style.setProperty("--arrow-shift", "0px");
         }, { passive: true });
     });
-});
+};
+
+const startContactPage = () => {
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initContactPage, { once: true });
+    } else {
+        initContactPage();
+    }
+};
+
+if (window.portfolioConfigReady && typeof window.portfolioConfigReady.then === "function") {
+    window.portfolioConfigReady.then(startContactPage).catch(startContactPage);
+} else {
+    startContactPage();
+}

@@ -1,0 +1,374 @@
+# ============================================================
+# Dev.Muntahi portfolio configuration
+# ============================================================
+# Projects power creations.html and featured cards on index.html.
+# Contacts power Contact.html, footer icons and muntahi.html.
+# Serve this site over HTTP/HTTPS so config.yml can be fetched.
+#
+# Project links are limited to project repositories and live demos.
+# Social profiles belong only in the contacts section.
+# ============================================================
+
+projects:
+  - id: stockmarketbf
+    title: StockMarketBF
+    category: GAMING MARKET ANALYSIS
+    icon: fa-solid fa-chart-line
+    image: images/projects/StockMarketBF.png
+    image_alt: StockMarketBF Blox Fruits market tracker and trade calculator
+    status: public
+    filters: [web, tool]
+    short: >-
+      A stock-market-inspired Blox Fruits platform for tracking item values,
+      studying market movement and evaluating player trades.
+    description: >-
+      StockMarketBF is a Flask-powered Blox Fruits market analysis website.
+      It presents game items like market assets, with value tracking, chart
+      views and trade calculation tools. The project uses external value data
+      and is being developed with historical data storage and market analysis
+      features.
+    links:
+      - label: Live website
+        url: https://stockmarketbf.vercel.app/
+        icon: fa-solid fa-globe
+    featured: true
+    featured_order: 1
+    link_text: Open market
+    home_category: Web Application
+    home_description: >-
+      Track Blox Fruits item values, explore market movement and analyze trades.
+
+  - id: deffen-ai
+    title: Deffen AI
+    category: AI WEB APPLICATION
+    icon: fa-solid fa-brain
+    image: images/projects/deffen.png
+    image_alt: Deffen AI chat assistant built with Flask and OpenRouter
+    status: public
+    filters: [ai, web]
+    short: >-
+      A Flask-powered AI chat assistant with configurable AI model support.
+    description: >-
+      Deffen AI is a browser-based AI chat application. Its Flask backend
+      manages configuration through YAML and environment variables, while
+      the frontend communicates with supported AI models through OpenRouter.
+    links:
+      - label: GitHub
+        url: https://github.com/gamermuntahi/My-Deffen-AI
+        icon: fa-brands fa-github
+      - label: Live demo
+        url: https://deffenai.vercel.app
+        icon: fa-solid fa-globe
+    featured: true
+    featured_order: 3
+    link_text: Try Deffen AI
+    home_category: Artificial Intelligence
+    home_description: >-
+      A configurable AI chat assistant built with Flask and OpenRouter.
+
+  - id: mexlib
+    title: MEXlib
+    category: PYTHON LIBRARY
+    icon: fa-brands fa-python
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+    image_alt: MEXlib Python library
+    status: public
+    filters: [software, tool]
+    short: >-
+      A Python package containing reusable developer utilities and
+      mathematical functionality.
+    description: >-
+      MEXlib is the modern continuation of the GMlib Python library project.
+      The package has included reusable utilities and mathematical tools such
+      as number theory, modular arithmetic, equation solving and related
+      computational helpers. The package is published on PyPI.
+    links:
+      - label: Original GitHub repository
+        url: https://github.com/gamermuntahi/MEXLIB
+        icon: fa-brands fa-github
+      - label: PyPI package
+        url: https://pypi.org/project/mexlib/
+        icon: fa-brands fa-python
+    featured: true
+    featured_order: 4
+    link_text: Explore library
+    home_category: Python Development
+    home_description: >-
+      A Python library for reusable developer utilities and mathematical tools.
+
+  - id: filesail
+    title: FileSail
+    category: WINDOWS TERMINAL TOOL
+    icon: fa-solid fa-terminal
+    image: images\projects\filesail.jpeg
+    image_alt: FileSail interactive Windows terminal file manager
+    status: public
+    filters: [tool, software]
+    short: >-
+      An interactive Windows terminal file manager with search, sorting,
+      filtering and file operations.
+    description: >-
+      FileSail is a lightweight Windows file manager delivered as a batch
+      application. It includes keyboard and mouse navigation, breadcrumb paths,
+      sorting, filtering, Smart Search and file actions such as copy, move,
+      rename and delete.
+    links:
+      - label: GitHub
+        url: https://github.com/gamermuntahi/FileSail
+        icon: fa-brands fa-github
+      - label: Website
+        url: https://filesail.vercel.app
+        icon: fa-solid fa-globe
+    featured: true
+
+  - id: shrf-server
+    title: SHRF Server
+    category: DATA MANAGEMENT
+    icon: fa-solid fa-database
+    image: images\projects\Shrf.jpg
+    image_alt: SHRF Server data management project
+    status: public
+    filters: [software, web]
+    short: >-
+      A cloud and intranet data management project focused on practical,
+      reliable data handling.
+    description: >-
+      SHRF Server is a data management project intended for cloud and local
+      network environments. Its focus is organizing and handling data through
+      a web-based interface. A verified public source repository was not
+      available in the supplied project information.
+    links:
+      - label: GitHub
+        url: https://github.com/gamermuntahi/Local-file-sharing-across-windows-stations
+        icon: fa-brands fa-github
+    featured: false
+
+  - id: portfolio
+    title: Developer Portfolio
+    category: WEB DEVELOPMENT
+    icon: fa-solid fa-globe
+    image: images\me.webp
+    image_alt: Dev.Muntahi personal developer portfolio
+    status: public
+    filters: [web]
+    short: >-
+      A responsive personal portfolio showcasing software projects,
+      development skills and technical work.
+    description: >-
+      The portfolio is built with HTML, CSS and JavaScript. It includes
+      project listings, configurable project and contact data, theme controls,
+      navigation and interactive interface effects.
+    links:
+      - label: GitHub
+        url: https://github.com/gamermuntahi/muntahi
+        icon: fa-brands fa-github
+      - label: Live website
+        url: https://muntahi.devs.surf
+        icon: fa-solid fa-globe
+    featured: false
+
+  - id: titan-plugin
+    title: Minecraft Titan Plugin
+    category: MINECRAFT PLUGIN
+    icon: fa-solid fa-gamepad
+    image: images/projects/titan.webp
+    image_alt: Minecraft Titan PaperMC plugin project
+    status: private
+    filters: [game, tool]
+    short: >-
+      A PaperMC plugin project exploring a Titan monster experience
+      for Minecraft communities.
+    description: >-
+      Minecraft Titan Plugin is a Minecraft server-side game development
+      project focused on adding a Titan-themed gameplay experience. A verified
+      public repository URL was not present in the supplied information.
+    links: []
+    featured: false
+
+  - id: webproxy
+    title: WebProxy
+    category: WEB INFRASTRUCTURE
+    icon: fa-solid fa-globe
+    image: https://webproxylive.vercel.app/assets/favicon.svg
+    image_alt: WebProxy project
+    status: public
+    filters: [web, tool, software]
+    short: >-
+      A web infrastructure project focused on making static websites
+      accessible through a proxy.
+    description: >-
+      WebProxy is a public project in the developer's GitHub account.
+      Consult its repository for the current implementation and supported
+      functionality.
+    links:
+      - label: GitHub
+        url: https://github.com/gamermuntahi/webproxy
+        icon: fa-brands fa-github
+      - label: website
+        url: https://webproxylive.vercel.app
+        icon: fa-solid fa-globe
+  
+    featured: true
+
+  - id: jarvis-ai
+    title: Jarvis AI
+    category: AI ASSISTANT
+    icon: fa-solid fa-robot
+    image: "https://store-images.s-microsoft.com/image/apps.6734.13771431061906645.2c20ddda-9ef8-4de7-a460-0164d4d89d21.ab162c22-b43c-4675-9036-10440bfdbb22"
+    image_alt: Jarvis AI assistant project
+    status: private
+    filters: [ai, software, tool]
+    short: >-
+      An AI assistant project exploring intelligent assistance and
+      automated workflows.
+    description: >-
+      Jarvis AI is one of the developer's AI assistant projects. No verified
+      public source repository or live demo was supplied for this configuration.
+    links: []
+    featured: false
+
+  - id: advanced-file-manager
+    title: Advanced File Manager
+    category: DESKTOP PRODUCTIVITY TOOL
+    icon: fa-solid fa-folder-tree
+    image: ""
+    image_alt: Advanced File Manager project
+    status: private
+    filters: [tool, software]
+    short: >-
+      A file-management software project focused on improving everyday
+      file operations and organization.
+    description: >-
+      Advanced File Manager is a software project mentioned among the
+      developer's creations. No verified public repository or live demo
+      was supplied for this configuration.
+    links: []
+    featured: false
+
+  - id: whatsapp-automation
+    title: WhatsApp Automation Systems
+    category: AUTOMATION SOFTWARE
+    icon: fa-solid fa-gears
+    image: "https://whatsappautomation.co.in/wp-content/uploads/2026/09/cropped-WhatsAppAutomation-Fav-Icon.jpeg"
+    image_alt: WhatsApp automation software project
+    status: public
+    filters: [software, tool]
+    short: >-
+      Automation software projects designed to streamline messaging-related
+      workflows.
+    description: >-
+      A collection of WhatsApp automation work mentioned among the
+      developer's software projects. No verified public repository or
+      live demo was supplied for this configuration.
+    links: 
+      -label: Github
+      url: https://github.com/progmuntahi/Whatsapp-automation
+      icon: fa-brands fa-github
+    featured: false
+
+  - id: secret-game
+    title: Secret Game Project
+    category: GAME DEVELOPMENT
+    icon: fa-solid fa-gamepad
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Boq7ON8v73osOzim3ygNFUEtY4ObkenGuRlQHCgWNw&s=10"
+    image_alt: Private game development project
+    status: private
+    filters: [game]
+    short: >-
+      A private game project currently in development.
+    description: >-
+      A private game project. Further details will be shared when the
+      project is ready for public release.
+    links: []
+    featured: false
+
+contacts:
+  - name: GitHub
+    tag: DEVELOPMENT
+    detail: "@gamermuntahi"
+    icon: fa-brands fa-github
+    url: https://github.com/gamermuntahi
+    aria_label: GitHub profile
+    tooltip: GitHub
+    profile_label: GitHub — gamermuntahi
+    show_on: [contact, footer, profile]
+
+  - name: Discord
+    tag: COMMUNITY
+    detail: Let's chat
+    icon: fa-brands fa-discord
+    url: https://discord.com/users/1121775566920622130
+    aria_label: Discord profile
+    tooltip: Discord
+    profile_label: Discord
+    show_on: [contact, footer, profile]
+
+  - name: Facebook
+    tag: SOCIAL
+    detail: Connect with me
+    icon: fa-brands fa-facebook
+    url: https://www.facebook.com/profile.php?id=100075381638762
+    aria_label: Facebook profile
+    tooltip: Facebook
+    profile_label: Facebook
+    show_on: [contact, footer, profile]
+
+  - name: Instagram
+    tag: SOCIAL
+    detail: "@gamermuntahi"
+    icon: fa-brands fa-instagram
+    url: https://www.instagram.com/gamermuntahi/
+    aria_label: Instagram profile
+    tooltip: Instagram
+    profile_label: Instagram
+    show_on: [contact, footer, profile]
+
+  - name: X / Twitter
+    tag: UPDATES
+    detail: "@gamermuntahi"
+    icon: fa-brands fa-x-twitter
+    url: https://x.com/gamermuntahi
+    aria_label: X profile
+    tooltip: X (Twitter)
+    profile_label: X — @gamermuntahi
+    show_on: [contact, footer, profile]
+
+  - name: YouTube
+    tag: CONTENT
+    detail: "GM's School"
+    icon: fa-brands fa-youtube
+    url: https://www.youtube.com/@gamermuntahischool
+    aria_label: "GM's School YouTube channel"
+    tooltip: YouTube — GM's School
+    profile_label: YouTube — GM's School
+    show_on: [contact, footer, profile]
+
+  - name: YouTube
+    tag: CONTENT
+    detail: "@GamerMuntahi"
+    icon: fa-brands fa-youtube
+    url: https://www.youtube.com/@GamerMuntahi
+    aria_label: GamerMuntahi YouTube channel
+    tooltip: YouTube — GamerMuntahi
+    profile_label: YouTube — Gamer Muntahi
+    show_on: [contact, footer, profile]
+
+  - name: Roblox
+    tag: GAMING
+    detail: Game projects
+    icon: fa-brands fa-roblox-creator-studio
+    url: https://www.roblox.com/users/4589098604/profile
+    aria_label: Roblox profile
+    tooltip: Roblox
+    profile_label: Roblox
+    show_on: [contact, footer, profile]
+
+  - name: Steam
+    tag: GAMING
+    detail: GamerMuntahi
+    icon: fa-brands fa-steam
+    url: https://steamcommunity.com/id/gamermuntahi
+    aria_label: Steam profile
+    tooltip: Steam
+    profile_label: Steam
+    show_on: [contact, footer, profile]

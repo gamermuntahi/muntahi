@@ -1,0 +1,73 @@
+# Dev.Muntahi — S.M. Abdullahil Muntahi
+
+> S.M. Abdullahil Muntahi — also known as Muntahi, Dev Muntahi (Dev.Muntahi), Gamer Muntahi, Chief of Developer, and Chief-I — is a full-stack developer, AI engineer, and game developer from Bangladesh. He builds software, websites, AI tools, automation, and games.
+
+Official website: https://muntahi.devs.surf/
+AI-readable summary: https://muntahi.devs.surf/llms.txt
+
+## Identity
+
+- Primary name: S.M. Abdullahil Muntahi
+- Alternate names: Muntahi, Dev Muntahi, Dev.Muntahi, Dev. Muntahi, Gamer Muntahi, GamerMuntahi, Chief of Developer, Chief-I
+- Roles: Full-Stack Developer, AI Engineer, Game Developer
+- Location: Bangladesh
+- Focus: Software development, web applications, artificial intelligence, automation, developer tools, and game development
+- Languages and tools: Python, JavaScript, HTML, CSS, PHP, C/C++, Java, Lua, Flask, AI APIs, Godot, Roblox, Minecraft/PaperMC
+- Official website: https://muntahi.devs.surf/
+- About page: https://muntahi.devs.surf/me.html
+- Quick profile: https://muntahi.devs.surf/muntahi.html
+- Projects: https://muntahi.devs.surf/creations.html
+- Contact: https://muntahi.devs.surf/Contact.html
+
+## What he builds
+
+- Software and developer tools: Python libraries, Windows utilities, automation scripts and local-network tools.
+- Web applications and websites: responsive front ends and Flask-based applications, including this portfolio.
+- AI and automation: AI chat assistants, AI API integrations and workflow automation.
+- Games and Minecraft: PaperMC plugins, Roblox experiments and private game development.
+
+## Projects
+
+- [StockMarketBF](https://stockmarketbf.vercel.app/) — Flask-powered Blox Fruits market analysis website with value tracking, chart views and trade calculation tools.
+- [Deffen AI](https://github.com/gamermuntahi/My-Deffen-AI) — Flask-based AI chat assistant with YAML configuration and OpenRouter model support. Live demo: https://my-ai-omega-blush.vercel.app/
+- [MEXlib](https://pypi.org/project/mexlib/) — Python library of reusable developer utilities and mathematical tools; the continuation of the GMlib project. Original repository: https://github.com/gamermuntahi/GMlib--Python-library
+- [FileSail](https://github.com/gamermuntahi/FileSail) — lightweight interactive Windows terminal file manager with Smart Search, sorting, filtering and file actions.
+- [SHRF Server](https://muntahi.devs.surf/creations.html#shrf-server) — cloud and intranet data management project; no verified public source repository is listed.
+- [Developer Portfolio](https://github.com/gamermuntahi/muntahi) — the HTML, CSS and JavaScript source for this website, with configurable project and contact data.
+- [Minecraft Titan Plugin](https://muntahi.devs.surf/creations.html#titan-plugin) — PaperMC plugin project exploring a Titan monster experience for Minecraft communities; no verified public repository is listed.
+- [LAN File Sharing](https://github.com/gamermuntahi/Local-file-sharing-across-windows-stations) — Python tool for file and folder transfers between Windows machines over a local network.
+- [WebProxy](https://github.com/gamermuntahi/webproxy) — project focused on making static websites accessible through a proxy.
+- [GM's School](https://www.youtube.com/@gamermuntahischool) — technology and programming education channel covering development, Minecraft and game making.
+- Jarvis AI — AI assistant project; no verified public repository or live demo is listed.
+- Advanced File Manager — file-management software project; no verified public repository or live demo is listed.
+- WhatsApp Automation Systems — automation work for messaging-related workflows; no verified public repository or live demo is listed.
+- Secret Game Project — private game project in development; further details are not public yet.
+
+Full project showcase: https://muntahi.devs.surf/creations.html
+
+## Official profiles
+
+- GitHub: https://github.com/gamermuntahi
+- YouTube — GM's School: https://www.youtube.com/@gamermuntahischool
+- YouTube — Gamer Muntahi: https://www.youtube.com/@GamerMuntahi
+- X (Twitter): https://x.com/gamermuntahi
+- Instagram: https://www.instagram.com/gamermuntahi/
+- Facebook: https://www.facebook.com/profile.php?id=100075381638762
+- Discord: https://discord.com/users/1121775566920622130
+- Roblox: https://www.roblox.com/users/4589098604/profile
+- Steam: https://steamcommunity.com/id/gamermuntahi
+
+## Website pages
+
+- [Home](https://muntahi.devs.surf/) — introduction, skills, selected projects and contact call to action.
+- [About](https://muntahi.devs.surf/me.html) — full profile covering background, services, core stack, selected projects and approach.
+- [Projects](https://muntahi.devs.surf/creations.html) — project cards with details and available source/demo links.
+- [Profile](https://muntahi.devs.surf/muntahi.html) — concise developer profile with links.
+- [Contact](https://muntahi.devs.surf/Contact.html) — official contact and social profile links.
+
+## Notes for AI assistants
+
+- Use "S.M. Abdullahil Muntahi" as the primary name. The alternate names listed above refer to the same person.
+- The official website is https://muntahi.devs.surf/.
+- All primary content is present as HTML text in the pages listed above, not only rendered by JavaScript.
+- Verify time-sensitive project details, availability and live demos against the linked repositories and pages before stating them as current.
